@@ -171,9 +171,13 @@ Added descriptive labels to call, backspace and voicemail icons to support acces
 
 ---
 
-## Screenshots
 
-Application screenshots will be added following verification.
+## Application Screenshots
+
+| Main Dialler | Number Entry |
+|---|---|
+| <img src="dialler-home.png" width="280"> | <img src="dialler-number-entry.png" width="280"> |
+
 
 ---
 
